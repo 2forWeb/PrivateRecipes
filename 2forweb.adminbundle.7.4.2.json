@@ -181,7 +181,7 @@
                         "        # The default allowed image mime_types\n",
                         "        image_mime_types: ['image/jpeg', 'image/jpg', 'image/png', 'image/gif', 'image/svg+xml']\n",
                         "        # The default allowed file mime_types\n",
-                        "        file_mime_types: ['application/pdf', 'application/vnd.ms-excel', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'plain/text']\n",
+                        "        file_mime_types: ['application/pdf', 'application/vnd.ms-excel', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'text/plain']\n",
                         "    menu_entries:\n",
                         "        # Adds a menu entry to administer all images uploaded\n",
                         "        show_images: false\n",
