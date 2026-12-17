@@ -254,7 +254,7 @@
                 },
                 {
                     "file": "config/packages/stof_doctrine_extensions.yaml",
-                    "content": "    orm:\n        default:\n            sluggable: true\n",
+                    "content": "    orm:\n        default:\n            sluggable: true\n            sortable: true\n",
                     "position": "bottom",
                     "warn_if_missing": true,
                     "requires": "stof/doctrine-extensions-bundle"
