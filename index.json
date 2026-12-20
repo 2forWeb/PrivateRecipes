@@ -12,7 +12,8 @@
         ],
         "2forweb/adminbundle-blog":  [
             "7.2.10",
-            "7.4.0"
+            "7.4.0",
+            "7.4.7"
         ],
         "2forweb/adminbundle-analytics": [
             "0.0.1-alpha"
