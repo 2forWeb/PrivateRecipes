@@ -51,22 +51,6 @@
                     "warn_if_missing": true
                 },
                 {
-                    "file": "config/packages/security.yaml",
-                    "content": "            - ROLE_APP_BLOG_CONFIG\n            - ROLE_APP_CATEGORY\n            - ROLE_APP_TAG\n            - ROLE_APP_AUTHOR\n            - ROLE_APP_POST\n            - ROLE_APP_PAGE\n            - ROLE_APP_MENU\n",
-                    "position": "after_target",
-                    "target": "ROLE_SC_ADMIN_USER:",
-                    "warn_if_missing": true,
-                    "requires": "symfony/security-bundle"
-                },
-                {
-                    "file": "config/packages/security.yaml",
-                    "content": "        ROLE_APP_CATEGORY:\n            - ROLE_APP_CATEGORY_CREATE\n            - ROLE_APP_CATEGORY_EDIT\n            - ROLE_APP_CATEGORY_DELETE\n        ROLE_APP_TAG:\n            - ROLE_APP_TAG_CREATE\n            - ROLE_APP_TAG_EDIT\n            - ROLE_APP_TAG_DELETE\n        ROLE_APP_POST:\n            - ROLE_APP_POST_CREATE\n            - ROLE_APP_POST_EDIT\n            - ROLE_APP_POST_DELETE\n        ROLE_APP_PAGE:\n            - ROLE_APP_PAGE_CREATE\n            - ROLE_APP_PAGE_EDIT\n            - ROLE_APP_PAGE_DELETE\n        ROLE_APP_MENU:\n            - ROLE_APP_MENU_CREATE\n            - ROLE_APP_MENU_EDIT\n            - ROLE_APP_MENU_DELETE\n        ROLE_APP_AUTHOR:\n            - ROLE_APP_AUTHOR_CREATE\n            - ROLE_APP_AUTHOR_EDIT\n            - ROLE_APP_AUTHOR_DELETE\n",
-                    "position": "after_target",
-                    "target": "role_hierarchy:",
-                    "warn_if_missing": true,
-                    "requires": "symfony/security-bundle"
-                },
-                {
                     "file": "config/packages/stof_doctrine_extensions.yaml",
                     "content": "            timestampable: true\n",
                     "position": "after_target",
