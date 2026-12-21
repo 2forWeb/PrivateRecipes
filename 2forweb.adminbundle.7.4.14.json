@@ -241,7 +241,7 @@
                 },
                 {
                     "file": "config/packages/security.yaml",
-                    "content": "    role_hierarchy:\n        ROLE_SC_ADMIN_USER:\n            - ROLE_APP_LOCALE # The \"Languages\" page, only shown with enable_locales\n#           - ROLE_APP_ENTITY\n        ROLE_APP_LOCALE:\n            - ROLE_APP_LOCALE_CREATE\n            - ROLE_APP_LOCALE_DELETE\n\n",
+                    "content": "    role_hierarchy:\n        ROLE_SC_ADMIN_USER:\n            - ROLE_APP_LOCALE\n        ROLE_APP_LOCALE:\n            - ROLE_APP_LOCALE_CREATE\n            - ROLE_APP_LOCALE_DELETE\n\n",
                     "position": "before_target",
                     "target": "when@test:",
                     "requires": "symfony/security-bundle"
