@@ -1,0 +1,35 @@
+{
+    "manifests": {
+        "2forweb/adminbundle-analytics": {
+            "manifest": {
+                "bundles": {
+                    "TwoForWeb\\AnalyticsAdminBundle\\AnalyticsAdminBundle": [
+                        "all"
+                    ]
+                }
+            },
+            "files": {
+                "config/packages/2forweb_analytics_admin.yaml": {
+                    "contents": [
+                        "analytics_admin:\n",
+                        "    # Set this to false to stop recording page views\n",
+                        "    analytics_on: true\n",
+                        "    # The GeoIP database with the visitors' cities. Without the file, page views have no location\n",
+                        "    geoip_database_path: '/usr/share/GeoIP/GeoLite2-City.mmdb'\n",
+                        "\n",
+                        "when@test:\n",
+                        "    analytics_admin:\n",
+                        "        analytics_on: false\n",
+                        "\n",
+                        "when@dev:\n",
+                        "    analytics_admin:\n",
+                        "        # On localhost every visitor has a private address, which isn't recorded. This uses a public one instead\n",
+                        "        analytics_dev_mode: true\n"
+                    ],
+                    "executable": false
+                }
+            },
+            "add-lines": []
+        }
+    }
+}
