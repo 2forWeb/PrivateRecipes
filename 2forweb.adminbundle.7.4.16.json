@@ -220,7 +220,7 @@
                 },
                 {
                     "file": ".env",
-                    "content": "\n###> TwoForWeb/AdminBundle ###\n# Change this in your .env.local to provide an obfuscated url to the admin panel\nSC_ADMIN_ROUTE_PREFIX=abcd\nSCHEME=https\n###< TwoForWeb/AdminBundle ###\n",
+                    "content": "\n###> TwoForWeb/AdminBundle ###\n# Change this in your .env.local to provide an obfuscated url to the admin panel\nSC_ADMIN_ROUTE_PREFIX=abcd\n###< TwoForWeb/AdminBundle ###\n",
                     "position": "bottom"
                 },
                 {
@@ -253,6 +253,14 @@
                     "position": "bottom",
                     "warn_if_missing": true,
                     "requires": "stof/doctrine-extensions-bundle"
+                },
+                {
+                    "file": "public/.htaccess",
+                    "content": "\n    # Redirect to https. Local servers don't read this file, so they can use http\n    RewriteCond %{HTTPS} !=on\n    RewriteCond %{REQUEST_URI} !^/\\.well-known/acme-challenge/\n    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]\n",
+                    "position": "after_target",
+                    "target": "RewriteEngine On",
+                    "warn_if_missing": true,
+                    "requires": "symfony/apache-pack"
                 }
             ],
             "ref": "c1e8f020a70f35e3279ed639ccce2934b299e3b3"
